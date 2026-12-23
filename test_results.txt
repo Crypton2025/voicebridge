@@ -1,0 +1,14 @@
+test_cross_room_and_invalid (__main__.Contract.test_cross_room_and_invalid) ... ok
+test_digit_guard_and_back_translation (__main__.Contract.test_digit_guard_and_back_translation) ... ok
+test_live_models_bidirectional_and_room (__main__.Contract.test_live_models_bidirectional_and_room) ... {"input": "Здравствуйте, мне нужно отремонтировать кран. Дом 14, квартира 6.", "output": "היי, אני צריך לתקן את הברז, רחוב 14, דירה 6.", "digits_warning": false, "seconds": 8.296}
+{"input": "אפשר להגיע מחר בשעה 10:30?", "output": "Мы можем прийти завтра в 10:30?", "digits_warning": false, "seconds": 0.506}
+{"input": "Выезд стоит 180 шекелей, детали оплачиваются отдельно.", "output": "יציאה עולה 180 שקל, הפרטים משולמים בנפרד.", "digits_warning": false, "seconds": 0.593}
+{"input": "לא ביום שלישי, אלא ביום חמישי.", "output": "Не во вторник, а в четверг.", "digits_warning": false, "seconds": 0.603}
+{"input": "Повторите, пожалуйста, номер дома. Я не расслышал.", "output": "תוכל לחזור על מספר הבית, בבקשה?", "digits_warning": false, "seconds": 0.569}
+ok
+test_static_pages (__main__.Contract.test_static_pages) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 16.713s
+
+OK

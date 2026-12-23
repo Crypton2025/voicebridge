@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+models/
+*.part
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+.DS_Store
